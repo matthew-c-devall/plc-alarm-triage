@@ -1,0 +1,17 @@
+{
+  "columns": {
+    "timestamp": "Event Time",
+    "alarm_id": "Tag",
+    "message": "Description",
+    "severity": "Priority",
+    "station": "Area",
+    "state": "Event Type"
+  },
+  "state_map": {
+    "RAISED": "ACTIVE",
+    "RTN": "CLEARED"
+  },
+  "timestamp_formats": [
+    "%d.%m.%Y %H:%M:%S"
+  ]
+}

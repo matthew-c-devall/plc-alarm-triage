@@ -1,0 +1,734 @@
+timestamp,alarm_id,message,severity,station,state
+2026-03-02 01:22:03.105,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-02 01:22:03.981,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-02 01:22:05.477,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACTIVE
+2026-03-02 01:22:06.183,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-02 01:22:06.272,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,ACTIVE
+2026-03-02 01:22:06.520,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,ACTIVE
+2026-03-02 01:22:08.273,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACKED
+2026-03-02 01:22:16.558,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACKED
+2026-03-02 01:22:59.753,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-02 01:23:04.899,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-02 01:23:05.372,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,CLEARED
+2026-03-02 01:23:06.341,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,CLEARED
+2026-03-02 01:23:06.688,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,CLEARED
+2026-03-02 01:23:09.223,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-02 05:06:45.657,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-02 05:06:49.175,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-02 05:06:54.523,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-02 05:06:57.804,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-02 05:06:59.927,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-02 05:08:26.342,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-02 05:08:32.127,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-02 05:08:34.527,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-02 05:08:35.639,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-02 06:47:34.145,OPR-301,Operator pause requested,INFO,Case_Packer,ACTIVE
+2026-03-02 06:48:36.941,OPR-301,Operator pause requested,INFO,Case_Packer,CLEARED
+2026-03-02 08:47:47.006,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-02 08:47:48.934,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-02 08:47:52.903,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-02 08:47:57.791,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-02 08:49:01.002,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-02 08:49:09.848,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-02 08:49:10.293,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-02 08:49:12.897,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-02 11:41:39.337,ADV-402,Stretch wrapper film low,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-02 11:51:00.321,ADV-402,Stretch wrapper film low,LOW,Palletizer_Outfeed,CLEARED
+2026-03-02 14:15:24.594,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-02 14:15:26.110,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-02 14:15:30.295,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-02 14:15:36.709,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-02 14:18:11.070,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-02 14:18:14.624,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-02 14:18:21.128,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-02 14:49:15.188,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-02 14:49:17.411,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-02 14:49:19.693,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-02 14:49:25.012,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-02 14:49:39.856,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-02 14:52:46.146,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-02 14:52:48.943,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-02 14:52:50.925,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-02 14:52:51.847,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-02 17:17:07.150,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-02 17:17:10.880,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-02 17:17:11.299,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-02 17:17:13.508,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-02 17:17:15.282,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-02 17:18:00.530,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-02 17:18:03.399,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-02 17:18:04.518,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-02 17:18:04.716,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-02 23:36:59.266,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-02 23:37:00.167,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-03 00:50:22.926,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-03 00:50:26.347,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-03 00:50:27.717,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-03 00:50:43.521,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-03 00:53:53.690,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-03 00:53:55.722,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-03 00:53:59.091,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-03 10:01:21.691,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-03 10:01:25.270,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-03 10:01:30.081,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-03 10:01:32.121,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-03 10:01:36.585,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-03 10:01:51.811,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-03 10:01:54.503,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-03 10:01:56.886,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-03 10:02:03.280,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-03 14:35:09.107,ADV-401,Case erector glue level low,LOW,Case_Packer,ACTIVE
+2026-03-03 14:36:57.126,ADV-401,Case erector glue level low,LOW,Case_Packer,CLEARED
+2026-03-03 15:16:00.251,VFD-201,VFD-201 overcurrent trip,CRITICAL,Infeed_Conveyor,ACTIVE
+2026-03-03 15:16:01.393,DRV-210,Infeed drive thermal warning,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-03 15:16:03.648,DRV-211,Infeed drive fault - run feedback lost,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-03 15:16:04.280,VFD-201,VFD-201 overcurrent trip,CRITICAL,Infeed_Conveyor,ACKED
+2026-03-03 15:16:08.143,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-03 15:16:10.887,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-03 15:16:22.136,DRV-211,Infeed drive fault - run feedback lost,HIGH,Infeed_Conveyor,ACKED
+2026-03-03 15:18:06.457,VFD-201,VFD-201 overcurrent trip,CRITICAL,Infeed_Conveyor,CLEARED
+2026-03-03 15:18:10.836,DRV-210,Infeed drive thermal warning,HIGH,Infeed_Conveyor,CLEARED
+2026-03-03 15:18:11.999,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-03 15:18:12.527,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-03 15:18:17.812,DRV-211,Infeed drive fault - run feedback lost,HIGH,Infeed_Conveyor,CLEARED
+2026-03-03 17:27:53.494,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-03 17:27:56.089,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-03 17:27:58.617,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-03 17:28:02.645,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-03 17:30:48.366,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-03 17:30:52.568,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-03 17:30:53.746,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-03 17:30:55.541,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-03 17:47:04.295,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-03 17:47:04.295,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-03 17:47:05.582,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACTIVE
+2026-03-03 17:47:06.795,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-03 17:47:08.018,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,ACTIVE
+2026-03-03 17:47:10.293,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,ACTIVE
+2026-03-03 17:47:14.594,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACKED
+2026-03-03 17:48:39.019,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-03 17:48:46.381,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,CLEARED
+2026-03-03 17:48:46.522,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,CLEARED
+2026-03-03 17:48:48.301,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-03 17:48:49.379,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,CLEARED
+2026-03-03 17:48:50.251,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-03 18:08:58.512,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-03 18:09:00.425,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-03 18:09:07.334,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-03 18:12:08.238,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-03 18:12:15.514,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-03 18:12:19.527,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-03 19:04:47.399,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-03 19:04:48.713,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-03 21:05:36.011,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,ACTIVE
+2026-03-03 21:08:48.254,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,CLEARED
+2026-03-03 21:59:19.687,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-03 21:59:19.687,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-03 21:59:21.273,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACTIVE
+2026-03-03 21:59:23.011,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,ACTIVE
+2026-03-03 21:59:23.080,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-03 21:59:23.340,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,ACTIVE
+2026-03-03 21:59:35.105,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACKED
+2026-03-03 21:59:36.004,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACKED
+2026-03-03 22:02:14.726,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-03 22:02:17.310,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,CLEARED
+2026-03-03 22:02:20.736,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-03 22:02:21.592,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,CLEARED
+2026-03-03 22:02:24.031,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-03 22:02:25.991,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,CLEARED
+2026-03-03 22:53:15.901,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-03 22:53:18.147,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-03 22:53:20.665,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-03 22:53:22.387,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-03 22:53:27.794,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-03 22:56:17.034,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-03 22:56:24.337,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-03 22:56:25.423,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-03 22:56:26.659,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-04 06:07:28.941,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-04 06:07:31.145,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-04 06:07:36.378,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-04 06:07:38.197,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-04 06:08:27.142,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-04 06:08:31.248,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-04 06:08:37.671,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-04 06:08:38.223,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-04 07:28:49.288,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-04 07:28:49.958,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-04 07:28:50.450,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACTIVE
+2026-03-04 07:28:52.867,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,ACTIVE
+2026-03-04 07:28:52.879,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,ACTIVE
+2026-03-04 07:28:52.921,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-04 07:28:58.174,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACKED
+2026-03-04 07:29:03.173,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACKED
+2026-03-04 07:31:17.270,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-04 07:31:21.545,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,CLEARED
+2026-03-04 07:31:22.552,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,CLEARED
+2026-03-04 07:31:23.873,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-04 07:31:26.620,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-04 07:31:27.991,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,CLEARED
+2026-03-04 09:30:37.879,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-04 09:30:40.908,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-04 09:30:41.917,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-04 09:30:49.196,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-04 09:31:59.179,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-04 09:32:09.350,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-04 09:32:10.568,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-04 09:32:11.051,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-04 11:20:40.067,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-04 11:20:41.332,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-04 11:39:49.391,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-04 11:39:51.096,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-04 11:39:54.973,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-04 11:39:58.962,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-04 11:40:11.872,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-04 11:43:20.373,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-04 11:43:24.980,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-04 11:43:25.029,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-04 11:43:28.946,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-04 14:58:20.545,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-04 14:58:20.545,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-04 14:58:22.836,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACTIVE
+2026-03-04 14:58:23.252,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-04 14:58:24.255,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,ACTIVE
+2026-03-04 14:58:24.493,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,ACTIVE
+2026-03-04 14:58:34.012,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACKED
+2026-03-04 14:58:41.650,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACKED
+2026-03-04 15:01:05.174,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-04 15:01:08.799,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,CLEARED
+2026-03-04 15:01:10.256,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-04 15:01:12.772,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-04 15:01:14.668,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,CLEARED
+2026-03-04 15:01:16.163,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,CLEARED
+2026-03-04 15:57:58.538,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-04 15:58:00.365,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-04 15:58:01.654,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-04 15:58:04.747,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-04 15:58:07.097,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-04 15:58:39.206,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-04 15:58:48.262,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-04 15:58:50.656,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-04 15:58:51.003,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-04 16:22:48.110,ADV-401,Case erector glue level low,LOW,Case_Packer,ACTIVE
+2026-03-04 16:30:54.093,ADV-401,Case erector glue level low,LOW,Case_Packer,CLEARED
+2026-03-04 16:31:57.738,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-04 16:32:00.791,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-04 16:32:03.115,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-04 16:32:04.426,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-04 16:32:07.483,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-04 16:32:55.222,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-04 16:32:57.909,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-04 16:33:02.280,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-04 16:33:02.851,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-04 19:50:18.868,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,ACTIVE
+2026-03-04 19:55:42.557,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,CLEARED
+2026-03-04 21:23:04.959,ADV-401,Case erector glue level low,LOW,Case_Packer,ACTIVE
+2026-03-04 21:30:07.249,ADV-401,Case erector glue level low,LOW,Case_Packer,CLEARED
+2026-03-04 22:19:30.735,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-04 22:19:31.271,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-04 22:19:32.966,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,ACTIVE
+2026-03-04 22:19:33.179,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACTIVE
+2026-03-04 22:19:33.868,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,ACTIVE
+2026-03-04 22:19:34.308,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-04 22:19:42.830,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACKED
+2026-03-04 22:19:50.418,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACKED
+2026-03-04 22:19:50.427,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACKED
+2026-03-04 22:22:09.031,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-04 22:22:13.685,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,CLEARED
+2026-03-04 22:22:15.391,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,CLEARED
+2026-03-04 22:22:15.394,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-04 22:22:20.026,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,CLEARED
+2026-03-04 22:22:20.423,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-05 06:26:46.566,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-05 06:26:46.566,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-05 06:26:48.605,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-05 06:26:48.815,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACTIVE
+2026-03-05 06:26:49.520,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,ACTIVE
+2026-03-05 06:26:50.736,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,ACTIVE
+2026-03-05 06:27:03.190,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACKED
+2026-03-05 06:27:19.458,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-05 06:27:25.352,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,CLEARED
+2026-03-05 06:27:25.533,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-05 06:27:30.264,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-05 06:27:30.374,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,CLEARED
+2026-03-05 06:27:30.885,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,CLEARED
+2026-03-05 06:32:16.503,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-05 06:32:17.193,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-05 06:32:22.671,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-05 06:32:23.487,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-05 06:32:25.347,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-05 06:32:26.270,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-05 06:32:32.024,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-05 06:32:33.151,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-05 08:21:41.993,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-05 08:21:43.609,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-05 08:21:49.835,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-05 08:21:51.518,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-05 08:25:31.913,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-05 08:25:38.467,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-05 08:25:43.752,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-05 09:33:56.930,OPR-302,Pallet full - waiting for removal,INFO,Palletizer_Outfeed,ACTIVE
+2026-03-05 09:36:33.634,OPR-302,Pallet full - waiting for removal,INFO,Palletizer_Outfeed,CLEARED
+2026-03-05 10:30:52.984,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-05 10:30:56.468,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-05 10:31:00.278,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-05 10:31:02.986,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-05 10:31:04.080,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-05 10:33:30.383,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-05 10:33:33.316,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-05 10:33:35.220,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-05 10:33:41.981,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-05 14:42:10.224,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,ACTIVE
+2026-03-05 14:53:38.137,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,CLEARED
+2026-03-05 16:55:47.651,OPR-301,Operator pause requested,INFO,Case_Packer,ACTIVE
+2026-03-05 16:57:56.531,OPR-301,Operator pause requested,INFO,Case_Packer,CLEARED
+2026-03-05 17:26:50.522,VFD-201,VFD-201 overcurrent trip,CRITICAL,Infeed_Conveyor,ACTIVE
+2026-03-05 17:26:52.897,DRV-210,Infeed drive thermal warning,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-05 17:26:55.857,DRV-211,Infeed drive fault - run feedback lost,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-05 17:26:58.380,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-05 17:26:59.007,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-05 17:27:01.516,VFD-201,VFD-201 overcurrent trip,CRITICAL,Infeed_Conveyor,ACKED
+2026-03-05 17:33:14.114,VFD-201,VFD-201 overcurrent trip,CRITICAL,Infeed_Conveyor,CLEARED
+2026-03-05 17:33:17.447,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-05 17:33:18.302,DRV-211,Infeed drive fault - run feedback lost,HIGH,Infeed_Conveyor,CLEARED
+2026-03-05 17:33:21.688,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-05 17:33:25.040,DRV-210,Infeed drive thermal warning,HIGH,Infeed_Conveyor,CLEARED
+2026-03-05 19:08:55.309,ADV-402,Stretch wrapper film low,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-05 19:20:03.621,ADV-402,Stretch wrapper film low,LOW,Palletizer_Outfeed,CLEARED
+2026-03-05 20:41:22.578,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,ACTIVE
+2026-03-05 20:49:51.242,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,CLEARED
+2026-03-05 21:47:20.877,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-05 21:47:23.800,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-05 21:47:26.396,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-05 21:49:19.171,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-05 21:49:23.272,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-05 21:49:25.231,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-05 23:41:37.508,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-05 23:41:38.013,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-05 23:41:39.220,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACTIVE
+2026-03-05 23:41:40.388,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,ACTIVE
+2026-03-05 23:41:41.063,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-05 23:41:41.516,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,ACTIVE
+2026-03-05 23:41:46.228,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACKED
+2026-03-05 23:41:55.010,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACKED
+2026-03-05 23:42:03.114,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACKED
+2026-03-05 23:43:44.320,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-05 23:43:48.911,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,CLEARED
+2026-03-05 23:43:51.165,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-05 23:43:53.455,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,CLEARED
+2026-03-05 23:43:54.625,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-05 23:43:55.250,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,CLEARED
+2026-03-06 00:29:21.854,VFD-201,VFD-201 overcurrent trip,CRITICAL,Infeed_Conveyor,ACTIVE
+2026-03-06 00:29:24.776,DRV-210,Infeed drive thermal warning,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-06 00:29:26.160,DRV-211,Infeed drive fault - run feedback lost,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-06 00:29:31.087,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-06 00:29:31.596,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-06 00:36:22.101,VFD-201,VFD-201 overcurrent trip,CRITICAL,Infeed_Conveyor,CLEARED
+2026-03-06 00:36:29.482,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-06 00:36:30.456,DRV-210,Infeed drive thermal warning,HIGH,Infeed_Conveyor,CLEARED
+2026-03-06 00:36:31.411,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-06 00:36:31.438,DRV-211,Infeed drive fault - run feedback lost,HIGH,Infeed_Conveyor,CLEARED
+2026-03-06 01:17:17.181,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-06 01:17:19.277,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-06 01:17:20.848,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-06 01:17:25.920,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-06 01:17:27.025,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-06 01:17:55.635,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-06 01:18:02.285,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-06 01:18:02.370,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-06 01:18:03.693,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-06 02:03:48.698,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,ACTIVE
+2026-03-06 02:06:35.028,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,CLEARED
+2026-03-06 05:13:34.188,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,ACTIVE
+2026-03-06 05:18:31.907,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,CLEARED
+2026-03-06 06:56:42.176,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-06 06:56:43.476,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-06 06:56:45.100,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-06 06:56:45.986,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-06 06:56:50.796,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-06 06:56:52.786,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-06 06:56:57.046,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-06 06:56:57.635,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-06 06:57:04.007,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-06 06:57:05.630,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-06 07:00:59.342,ADV-401,Case erector glue level low,LOW,Case_Packer,ACTIVE
+2026-03-06 07:05:10.428,ADV-401,Case erector glue level low,LOW,Case_Packer,CLEARED
+2026-03-06 08:06:03.490,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-06 08:06:04.100,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-06 08:06:04.808,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACTIVE
+2026-03-06 08:06:05.661,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,ACTIVE
+2026-03-06 08:06:06.043,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-06 08:06:08.764,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,ACTIVE
+2026-03-06 08:06:17.750,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACKED
+2026-03-06 08:06:21.261,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACKED
+2026-03-06 08:06:27.342,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACKED
+2026-03-06 08:07:15.059,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-06 08:07:17.160,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-06 08:07:20.848,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-06 08:07:23.965,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,CLEARED
+2026-03-06 08:07:24.259,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,CLEARED
+2026-03-06 08:07:25.037,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,CLEARED
+2026-03-06 11:52:34.157,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-06 11:52:37.744,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-06 11:52:38.417,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-06 11:52:42.500,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-06 11:55:44.015,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-06 11:55:50.718,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-06 11:55:55.534,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-06 11:55:55.587,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-06 12:30:47.460,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-06 12:30:48.405,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-06 12:30:55.604,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-06 12:30:57.548,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-06 12:31:01.294,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-06 12:31:02.097,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-06 12:31:09.466,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-06 12:31:11.244,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-06 12:31:15.697,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-06 12:31:16.279,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-06 13:55:25.801,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-06 13:55:26.107,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-06 13:55:28.040,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,ACTIVE
+2026-03-06 13:55:28.296,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACTIVE
+2026-03-06 13:55:28.304,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-06 13:55:29.356,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,ACTIVE
+2026-03-06 13:55:38.442,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACKED
+2026-03-06 13:55:46.164,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACKED
+2026-03-06 13:55:46.504,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACKED
+2026-03-06 13:57:29.145,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-06 13:57:32.351,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-06 13:57:33.308,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,CLEARED
+2026-03-06 13:57:36.503,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,CLEARED
+2026-03-06 13:57:36.648,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,CLEARED
+2026-03-06 13:57:36.960,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-06 15:07:07.405,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-06 15:07:10.616,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-06 15:07:14.235,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-06 15:07:18.713,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-06 15:10:02.434,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-06 15:10:04.844,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-06 15:10:05.123,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-06 15:10:12.489,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-06 17:54:22.295,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-06 17:54:24.065,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-06 17:54:29.682,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-06 17:54:33.870,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-06 17:58:14.679,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-06 17:58:16.935,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-06 17:58:17.438,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-06 17:58:26.260,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-06 21:44:35.419,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,ACTIVE
+2026-03-06 21:49:40.814,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,CLEARED
+2026-03-06 22:36:40.486,ADV-401,Case erector glue level low,LOW,Case_Packer,ACTIVE
+2026-03-06 22:47:49.137,ADV-401,Case erector glue level low,LOW,Case_Packer,CLEARED
+2026-03-07 03:11:35.930,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-07 03:11:39.491,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-07 03:11:42.273,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-07 03:11:45.291,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-07 03:14:59.523,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-07 03:15:04.563,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-07 03:15:06.922,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-07 03:15:10.734,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-07 05:59:04.352,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 05:59:05.456,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 05:59:11.090,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 05:59:12.331,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 05:59:14.578,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 05:59:15.709,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 05:59:23.349,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 05:59:24.904,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 05:59:26.669,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 05:59:27.724,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 05:59:35.443,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 05:59:36.890,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 05:59:40.100,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 05:59:40.746,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 07:41:53.971,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-07 07:41:53.971,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-07 07:41:54.975,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACTIVE
+2026-03-07 07:41:56.940,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,ACTIVE
+2026-03-07 07:41:57.291,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 07:41:58.103,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,ACTIVE
+2026-03-07 07:42:01.444,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACKED
+2026-03-07 07:42:13.608,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACKED
+2026-03-07 07:42:37.114,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-07 07:42:42.438,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,CLEARED
+2026-03-07 07:42:46.374,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,CLEARED
+2026-03-07 07:42:47.014,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-07 07:42:47.766,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 07:42:48.442,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,CLEARED
+2026-03-07 08:54:12.869,OPR-302,Pallet full - waiting for removal,INFO,Palletizer_Outfeed,ACTIVE
+2026-03-07 08:57:12.972,OPR-302,Pallet full - waiting for removal,INFO,Palletizer_Outfeed,CLEARED
+2026-03-07 12:21:59.180,VFD-201,VFD-201 overcurrent trip,CRITICAL,Infeed_Conveyor,ACTIVE
+2026-03-07 12:22:00.988,DRV-210,Infeed drive thermal warning,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-07 12:22:03.808,DRV-211,Infeed drive fault - run feedback lost,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-07 12:22:05.978,VFD-201,VFD-201 overcurrent trip,CRITICAL,Infeed_Conveyor,ACKED
+2026-03-07 12:22:07.174,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-07 12:22:08.248,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-07 12:22:18.662,DRV-211,Infeed drive fault - run feedback lost,HIGH,Infeed_Conveyor,ACKED
+2026-03-07 12:28:09.729,VFD-201,VFD-201 overcurrent trip,CRITICAL,Infeed_Conveyor,CLEARED
+2026-03-07 12:28:13.039,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-07 12:28:15.861,DRV-211,Infeed drive fault - run feedback lost,HIGH,Infeed_Conveyor,CLEARED
+2026-03-07 12:28:16.149,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-07 12:28:16.874,DRV-210,Infeed drive thermal warning,HIGH,Infeed_Conveyor,CLEARED
+2026-03-07 15:07:01.557,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 15:07:02.666,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 15:07:08.159,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 15:07:09.669,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 15:07:16.645,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 15:07:18.490,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 15:07:25.628,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 15:07:26.101,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 15:07:32.981,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 15:07:34.654,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 15:07:38.301,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 15:07:39.170,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 15:07:41.440,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 15:07:42.439,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 15:30:12.059,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-07 15:30:13.624,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-07 15:30:20.362,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-07 15:30:23.883,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-07 15:32:13.988,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-07 15:32:18.277,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-07 15:32:21.859,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-07 15:32:24.202,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-07 15:54:13.494,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-07 15:54:15.737,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-07 15:54:20.337,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-07 15:54:31.256,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-07 15:56:48.681,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-07 15:56:51.283,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-07 15:56:56.566,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-07 16:57:22.464,ADV-402,Stretch wrapper film low,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-07 17:03:46.770,ADV-402,Stretch wrapper film low,LOW,Palletizer_Outfeed,CLEARED
+2026-03-07 17:08:29.297,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-07 17:08:29.297,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-07 17:08:30.634,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACTIVE
+2026-03-07 17:08:31.605,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 17:08:32.708,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,ACTIVE
+2026-03-07 17:08:33.714,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,ACTIVE
+2026-03-07 17:08:37.483,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACKED
+2026-03-07 17:08:50.393,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACKED
+2026-03-07 17:08:52.941,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACKED
+2026-03-07 17:09:59.396,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-07 17:10:02.979,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-07 17:10:05.550,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,CLEARED
+2026-03-07 17:10:05.963,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,CLEARED
+2026-03-07 17:10:09.810,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,CLEARED
+2026-03-07 17:10:10.722,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 17:49:17.940,ADV-402,Stretch wrapper film low,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-07 17:50:54.604,ADV-402,Stretch wrapper film low,LOW,Palletizer_Outfeed,CLEARED
+2026-03-07 18:12:14.803,VFD-201,VFD-201 overcurrent trip,CRITICAL,Infeed_Conveyor,ACTIVE
+2026-03-07 18:12:16.359,DRV-210,Infeed drive thermal warning,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-07 18:12:19.213,DRV-211,Infeed drive fault - run feedback lost,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-07 18:12:22.122,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-07 18:12:25.640,DRV-211,Infeed drive fault - run feedback lost,HIGH,Infeed_Conveyor,ACKED
+2026-03-07 18:12:26.584,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-07 18:12:35.471,DRV-210,Infeed drive thermal warning,HIGH,Infeed_Conveyor,ACKED
+2026-03-07 18:12:39.151,VFD-201,VFD-201 overcurrent trip,CRITICAL,Infeed_Conveyor,ACKED
+2026-03-07 18:18:38.689,VFD-201,VFD-201 overcurrent trip,CRITICAL,Infeed_Conveyor,CLEARED
+2026-03-07 18:18:44.772,DRV-211,Infeed drive fault - run feedback lost,HIGH,Infeed_Conveyor,CLEARED
+2026-03-07 18:18:47.625,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-07 18:18:48.824,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-07 18:18:50.658,DRV-210,Infeed drive thermal warning,HIGH,Infeed_Conveyor,CLEARED
+2026-03-07 18:43:43.600,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-07 18:43:45.700,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-07 18:43:49.643,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-07 18:43:51.763,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-07 18:44:08.240,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-07 18:44:34.439,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-07 18:44:39.320,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-07 18:44:41.958,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-07 18:44:43.332,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-07 19:37:18.174,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 19:37:19.182,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 19:37:23.725,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 19:37:24.631,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 19:37:32.524,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 19:37:34.073,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 19:37:37.224,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 19:37:38.839,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 19:37:44.226,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 19:37:46.021,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 19:37:50.949,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 19:37:51.406,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 19:37:58.985,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-07 19:37:59.494,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-07 20:04:58.549,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-07 20:05:02.019,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-07 20:05:07.217,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-07 20:05:09.787,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-07 20:06:27.920,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-07 20:06:34.171,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-07 20:06:36.170,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-07 20:06:39.004,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-08 00:56:14.875,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-08 00:56:16.770,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-08 00:56:21.813,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-08 00:56:24.125,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-08 00:56:27.300,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-08 00:57:38.494,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-08 00:57:44.911,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-08 00:57:46.883,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-08 00:57:48.947,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-08 05:34:12.470,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,ACTIVE
+2026-03-08 05:41:04.536,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,CLEARED
+2026-03-08 08:37:34.633,ADV-402,Stretch wrapper film low,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-08 08:40:12.174,ADV-402,Stretch wrapper film low,LOW,Palletizer_Outfeed,CLEARED
+2026-03-08 10:51:56.955,OPR-302,Pallet full - waiting for removal,INFO,Palletizer_Outfeed,ACTIVE
+2026-03-08 10:54:05.776,OPR-302,Pallet full - waiting for removal,INFO,Palletizer_Outfeed,CLEARED
+2026-03-08 11:07:56.679,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 11:07:58.272,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 11:08:04.810,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 11:08:05.971,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 11:08:08.166,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 11:08:09.810,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 11:08:12.994,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 11:08:14.215,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 11:08:20.618,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 11:08:21.192,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 11:08:26.945,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 11:08:28.151,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 11:08:29.547,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 11:08:31.459,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 11:08:33.771,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 11:08:34.240,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 11:08:37.094,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 11:08:38.747,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 11:33:46.721,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-08 11:33:49.658,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-08 11:33:55.611,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-08 11:33:57.551,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-08 11:34:02.217,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACKED
+2026-03-08 11:34:58.557,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-08 11:35:07.139,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-08 11:35:07.414,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-08 11:35:10.483,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-08 11:47:39.678,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,ACTIVE
+2026-03-08 11:47:41.375,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,ACTIVE
+2026-03-08 11:47:44.882,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,ACTIVE
+2026-03-08 11:47:49.984,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,ACTIVE
+2026-03-08 11:49:00.959,INF-010,Infeed conveyor jam detected,HIGH,Infeed_Conveyor,CLEARED
+2026-03-08 11:49:05.498,PAL-040,Palletizer outfeed starved - no cases,LOW,Palletizer_Outfeed,CLEARED
+2026-03-08 11:49:11.667,RBT-020,Robot cell waiting for product,MEDIUM,Robot_Cell_1,CLEARED
+2026-03-08 11:49:12.087,CPK-030,Case packer starved - no product,MEDIUM,Case_Packer,CLEARED
+2026-03-08 13:31:00.435,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 13:31:00.952,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 13:31:08.570,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 13:31:09.099,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 13:31:14.459,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 13:31:15.832,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 13:31:19.936,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 13:31:20.441,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 13:31:28.702,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 13:31:29.542,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 13:31:31.597,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 13:31:33.009,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 13:31:37.210,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 13:31:38.487,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 13:31:42.320,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 13:31:43.240,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 13:31:49.279,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 13:31:51.270,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 16:04:13.965,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 16:04:15.002,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 16:04:20.951,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 16:04:21.654,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 16:04:24.863,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 16:04:25.458,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 16:04:30.253,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 16:04:32.009,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 16:04:34.287,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 16:04:35.414,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 16:04:39.144,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 16:04:40.604,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 16:04:48.020,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 16:04:49.446,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 16:04:52.907,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 16:04:54.262,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 16:05:01.268,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 16:05:01.702,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 17:12:16.687,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-08 17:12:16.687,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-08 17:12:18.924,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACTIVE
+2026-03-08 17:12:18.969,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,ACTIVE
+2026-03-08 17:12:19.364,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 17:12:21.860,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,ACTIVE
+2026-03-08 17:12:25.078,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACKED
+2026-03-08 17:12:37.362,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACKED
+2026-03-08 17:13:23.905,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-08 17:13:27.056,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 17:13:30.723,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,CLEARED
+2026-03-08 17:13:30.922,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-08 17:13:35.570,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,CLEARED
+2026-03-08 17:13:35.704,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,CLEARED
+2026-03-08 17:15:01.872,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 17:15:02.960,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 17:15:07.820,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 17:15:09.640,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 17:15:13.269,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 17:15:14.331,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 17:15:19.704,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 17:15:21.427,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 17:15:22.848,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 17:15:23.885,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 17:15:29.909,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 17:15:31.476,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 17:15:37.952,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 17:15:38.852,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 17:15:44.682,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 17:15:45.582,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 17:15:52.180,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 17:15:52.987,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 19:25:34.171,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-08 19:25:34.626,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-08 19:25:36.405,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACTIVE
+2026-03-08 19:25:37.391,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,ACTIVE
+2026-03-08 19:25:37.410,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 19:25:38.564,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,ACTIVE
+2026-03-08 19:25:47.066,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACKED
+2026-03-08 19:25:50.100,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACKED
+2026-03-08 19:28:28.934,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-08 19:28:37.410,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,CLEARED
+2026-03-08 19:28:37.662,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-08 19:28:37.944,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,CLEARED
+2026-03-08 19:28:40.336,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,CLEARED
+2026-03-08 19:28:40.365,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 20:22:58.078,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 20:22:59.716,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 20:23:05.692,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 20:23:07.353,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 20:23:09.775,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 20:23:11.128,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 20:23:13.093,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 20:23:13.936,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 20:23:19.262,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 20:23:21.236,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 20:23:22.207,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 20:23:24.187,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 20:23:29.680,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 20:23:30.944,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 20:23:33.526,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 20:23:35.203,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 20:23:37.429,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 20:23:38.004,PE-104,Photoeye PE-104 blocked,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 20:52:05.478,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-08 20:52:05.478,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACTIVE
+2026-03-08 20:52:07.495,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,ACTIVE
+2026-03-08 20:52:08.096,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,ACTIVE
+2026-03-08 20:52:08.734,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,ACTIVE
+2026-03-08 20:52:10.675,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,ACTIVE
+2026-03-08 20:52:14.708,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,ACKED
+2026-03-08 20:52:17.856,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,ACKED
+2026-03-08 20:55:01.254,SAF-001,Safety gate A opened while running,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-08 20:55:04.155,PAL-041,Palletizer outfeed stopped by safety circuit,MEDIUM,Palletizer_Outfeed,CLEARED
+2026-03-08 20:55:07.662,CPK-031,Case packer stopped by safety circuit,MEDIUM,Case_Packer,CLEARED
+2026-03-08 20:55:10.463,RBT-021,Robot cell safe-stop active,HIGH,Robot_Cell_1,CLEARED
+2026-03-08 20:55:11.273,SAF-002,Zone A E-stop circuit tripped,CRITICAL,Safety_Zone_A,CLEARED
+2026-03-08 20:55:12.288,INF-012,Infeed conveyor stopped by safety circuit,MEDIUM,Infeed_Conveyor,CLEARED
+2026-03-08 21:02:17.222,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,ACTIVE
+2026-03-08 21:09:00.039,ADV-403,Robot cell air pressure low (advisory),LOW,Robot_Cell_1,CLEARED
+2026-03-08 21:21:16.597,OPR-301,Operator pause requested,INFO,Case_Packer,ACTIVE
+2026-03-08 21:22:15.735,OPR-301,Operator pause requested,INFO,Case_Packer,CLEARED
+2026-03-08 23:52:10.000,ADV-402,Stretch wrapper film low,LOW,Palletizer_Outfeed,ACTIVE

@@ -1,0 +1,9 @@
+Event Time,Tag,Description,Priority,Area,Event Type
+02.03.2026 06:10:01,PE-205,Photoeye PE-205 blocked,High,Line 2 Infeed,RAISED
+02.03.2026 06:10:03,CONV-310,Line 2 conveyor stopped,Medium,Line 2 Conveyor,RAISED
+02.03.2026 06:10:06,WRP-411,Wrapper waiting for product,Low,Line 2 Wrapper,RAISED
+02.03.2026 06:11:20,PE-205,Photoeye PE-205 blocked,High,Line 2 Infeed,RTN
+02.03.2026 06:11:31,CONV-310,Line 2 conveyor stopped,Medium,Line 2 Conveyor,RTN
+02.03.2026 06:11:35,WRP-411,Wrapper waiting for product,Low,Line 2 Wrapper,RTN
+02.03.2026 09:45:12,WRP-402,Wrapper film low,Low,Line 2 Wrapper,RAISED
+02.03.2026 09:52:40,WRP-402,Wrapper film low,Low,Line 2 Wrapper,RTN
