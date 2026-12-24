@@ -1,0 +1,99 @@
+# PLC Alarm Triage Report
+
+**Source:** sample_line_alarms.csv  
+**Period:** 2026-03-02 01:22:03 to 2026-03-08 23:52:10 (7 days)  
+**Settings:** burst window 10s, chatter = 3 or more activations within 60s
+
+## Key Numbers
+
+| KPI | Value |
+|---|---|
+| Alarm activations | 338 across 19 distinct alarms |
+| Fault episodes | 90 (50 cascades, 40 isolated) |
+| Total alarm-active time | 11h 29m 44s |
+| Episode downtime (overlaps merged) | 4h 20m 46s |
+| Peak alarm rate | 15 alarms in 10 minutes |
+| Chattering alarms | 1 (11 chatter episodes) |
+| Unclosed alarms (no clear in log) | 1 |
+| Top first-out trigger | INF-010 - Infeed conveyor jam detected (30 episodes, 33.3%) |
+| Top downtime driver | RBT-020 - Robot cell waiting for product (1h 34m 39s, 13.7%) |
+| Alarms making up 80% of downtime | 12 |
+
+## Top Pareto Downtime Drivers
+
+| # | Alarm | Station | Description | Count | Downtime | % of total | Cumulative |
+|---|---|---|---|---|---|---|---|
+| 1 | RBT-020 | Robot_Cell_1 | Robot cell waiting for product | 35 | 1h 34m 39s | 13.7% | 13.7% |
+| 2 | CPK-030 | Case_Packer | Case packer starved - no product | 35 | 1h 32m 08s | 13.4% | 27.1% |
+| 3 | INF-010 | Infeed_Conveyor | Infeed conveyor jam detected | 30 | 1h 04m 00s | 9.3% | 36.4% |
+| 4 | ADV-403 | Robot_Cell_1 | Robot cell air pressure low (advisory) | 9 | 54m 57s | 8.0% | 44.3% |
+| 5 | PAL-040 | Palletizer_Outfeed | Palletizer outfeed starved - no cases | 24 | 44m 53s | 6.5% | 50.8% |
+| 6 | ADV-401 | Case_Packer | Case erector glue level low | 5 | 32m 16s | 4.7% | 55.5% |
+| 7 | ADV-402 | Palletizer_Outfeed | Stretch wrapper film low | 6 | 31m 08s | 4.5% | 60.0% |
+| 8 | SAF-002 | Safety_Zone_A | Zone A E-stop circuit tripped | 15 | 30m 14s | 4.4% | 64.4% |
+| 9 | RBT-021 | Robot_Cell_1 | Robot cell safe-stop active | 15 | 30m 02s | 4.3% | 68.8% |
+| 10 | INF-012 | Infeed_Conveyor | Infeed conveyor stopped by safety circuit | 15 | 29m 40s | 4.3% | 73.1% |
+
+## Top Recurring Cascades
+
+| # | First-out (root) | Downstream alarms | Times | Total downtime | Avg per event |
+|---|---|---|---|---|---|
+| 1 | INF-010 (Infeed_Conveyor) | RBT-020, CPK-030, PAL-040 | 24 | 50m 07s | 2m 05s |
+| 2 | SAF-001 (Safety_Zone_A) | SAF-002, RBT-021, INF-012, CPK-031, PAL-041 | 15 | 31m 05s | 2m 04s |
+| 3 | VFD-201 (Infeed_Conveyor) | DRV-210, DRV-211, RBT-020, CPK-030 | 5 | 28m 55s | 5m 47s |
+| 4 | INF-010 (Infeed_Conveyor) | RBT-020, CPK-030 | 6 | 18m 43s | 3m 07s |
+
+## Top First-Out Triggers
+
+| # | Alarm | Station | Description | Episodes | % of episodes | Cascades | Avg downstream | Episode downtime |
+|---|---|---|---|---|---|---|---|---|
+| 1 | INF-010 | Infeed_Conveyor | Infeed conveyor jam detected | 30 | 33.3% | 30 | 2.8 | 1h 08m 50s |
+| 2 | SAF-001 | Safety_Zone_A | Safety gate A opened while running | 15 | 16.7% | 15 | 5.0 | 31m 05s |
+| 3 | PE-104 | Infeed_Conveyor | Photoeye PE-104 blocked | 14 | 15.6% | 0 | 0.0 | 1m 39s |
+| 4 | ADV-403 | Robot_Cell_1 | Robot cell air pressure low (advisory) | 9 | 10.0% | 0 | 0.0 | 54m 57s |
+| 5 | ADV-402 | Palletizer_Outfeed | Stretch wrapper film low | 6 | 6.7% | 0 | 0.0 | 31m 08s |
+
+## Chattering / Bad-Actor Alerts
+
+| Alarm | Station | Chatter episodes | Chatter activations | % of all alarms | Peak in window | Trend |
+|---|---|---|---|---|---|---|
+| PE-104 | Infeed_Conveyor | 11 | 80 | 24.6% | 9 | ramping_up (4 ramping days) |
+
+- **PE-104** chatter activations by day: 03-05: 4, 03-06: 10, 03-07: 21, 03-08: 45
+
+Top alarms by volume:
+
+| # | Alarm | Description | Count | % of volume | Cumulative | Chattering |
+|---|---|---|---|---|---|---|
+| 1 | PE-104 | Photoeye PE-104 blocked | 83 | 24.6% | 24.6% | yes |
+| 2 | CPK-030 | Case packer starved - no product | 35 | 10.4% | 34.9% |  |
+| 3 | RBT-020 | Robot cell waiting for product | 35 | 10.4% | 45.3% |  |
+| 4 | INF-010 | Infeed conveyor jam detected | 30 | 8.9% | 54.1% |  |
+| 5 | PAL-040 | Palletizer outfeed starved - no cases | 24 | 7.1% | 61.2% |  |
+
+## Shift Breakdown
+
+| Shift | Hours | Alarms | Episodes | Alarm-active time | % of time |
+|---|---|---|---|---|---|
+| Shift 1 | 06:00-14:00 | 114 | 29 | 2h 56m 54s | 25.6% |
+| Shift 2 | 14:00-22:00 | 165 | 44 | 6h 05m 00s | 52.9% |
+| Shift 3 | 22:00-06:00 | 59 | 17 | 2h 27m 51s | 21.4% |
+
+## Station Downtime
+
+| # | Station | Alarms | Downtime (merged) | % of total |
+|---|---|---|---|---|
+| 1 | Robot_Cell_1 | 59 | 2h 59m 37s | 29.7% |
+| 2 | Case_Packer | 58 | 2h 38m 13s | 26.1% |
+| 3 | Infeed_Conveyor | 143 | 2h 04m 13s | 20.5% |
+| 4 | Palletizer_Outfeed | 48 | 1h 52m 57s | 18.7% |
+| 5 | Safety_Zone_A | 30 | 30m 18s | 5.0% |
+
+## Data Quality Notes
+
+- Rows read: 733, parsed: 733, skipped: 0
+- Unclosed alarms: 1, clears without an active: 0, duplicate actives ignored: 0
+  - ADV-402 (Palletizer_Outfeed) active since 2026-03-08 23:52:10 - no clear before end of log
+- Alarm-active time is used as the downtime measure; unclosed alarms are excluded from it.
+
+_Generated by plc-alarm-triage 1.0.0. Read-only analysis of an exported log; nothing was sent to any controller._
