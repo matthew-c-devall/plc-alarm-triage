@@ -33,7 +33,7 @@ def test_no_forbidden_words_anywhere_in_repo():
 def test_license_copyright_line():
     text = (ROOT / "LICENSE").read_text()
     assert text.startswith("MIT License")
-    assert "Copyright (c) 2026 Matthew Devall" in text
+    assert "Copyright (c) 2026 Discussions LLC" in text
 
 
 def test_readme_disclaimer_and_sections():
