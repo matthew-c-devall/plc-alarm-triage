@@ -200,4 +200,4 @@ The suite covers ingestion and column mapping, burst grouping, first-out ties, c
 
 ## License
 
-MIT - see [LICENSE](LICENSE). Copyright (c) 2026 Matthew Devall.
+MIT - see [LICENSE](LICENSE). Copyright (c) 2026 Discussions LLC.
